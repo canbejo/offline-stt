@@ -1,0 +1,7 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/canbejo/offline-stt/releases/download/v1.1.0/OfflineSTT-v1.1.0.apk",
+  "notes": "Microphone recording + in-app updater / Rekam mikrofon + update dalam aplikasi",
+  "sha256": "7e2ac929134a940730e36911edf184ac81cb19c68d90d2e0fa1eda746b200c4d"
+}
